@@ -26,7 +26,13 @@
 + Unidrive4.s
 > 308 bytes ($0500-$0634)
 
+## FP-operations
 
++ Unidrive4p.s
+> 308 bytes ($0500-$0634)
+
++ Unidrive4p2.s
+> 8 bytes ($062D-$0635)
 
 
 
