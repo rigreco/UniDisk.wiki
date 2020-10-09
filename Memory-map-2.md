@@ -2,5 +2,5 @@
 
 > 2K RAM =
 
-* Firmware zero page (
+* 192 Firmware zero page ($0000-
 
